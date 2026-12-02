@@ -583,4 +583,6 @@ Only `HKLM:` and `HKCU:` exist as drives by default. Use the `Registry::` prefix
 | `Import-Module .\MyModule\MyModule.psd1` | Load the module into the session. |
 | `$env:PSModulePath -split ';'` | Folders where PowerShell looks for modules automatically. |
 
-This cheatsheet has been generated with Claude.
+---
+
+This cheatsheet was created with the help of AI.
