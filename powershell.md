@@ -1,10 +1,8 @@
 # PowerShell Cheat Sheet
 
-**Legend**
-- `[5.1]`: Windows PowerShell 5.1 only
-- `[7+]`: PowerShell 7 or later only
-
 ---
+
+**Contents:** [Help & Discovery](#1-help--discovery) · [System Information](#2-system-information) · [Terminal History](#3-terminal-history-psreadline) · [Navigation, Files & Directories](#4-navigation-files--directories) · [Redirection & Pipeline](#5-redirection--pipeline-operators) · [Finding & Filtering](#6-finding--filtering) · [Processes](#7-processes) · [Users & Groups](#8-users--groups) · [Networking](#9-networking) · [Remoting](#10-powershell-remoting) · [Environment Variables](#11-environment-variables) · [Services](#12-services) · [Scheduled Tasks](#13-scheduled-tasks-schtasks-equivalents) · [Web](#14-interacting-with-the-web) · [Event Logs](#15-event-logs-wevtutil-equivalents) · [Registry](#16-windows-registry) · [Security & Execution Policy](#17-security-permissions--execution-policy) · [Jobs](#18-jobs-background-tasks) · [Scripting](#19-powershell-scripting)
 
 ## 1. Help & Discovery
 
